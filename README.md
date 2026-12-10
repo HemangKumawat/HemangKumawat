@@ -1,33 +1,23 @@
-### Hemang Kumawat
-
-Physicist and systems builder in Berlin — pure-Rust scientific computing, Lean 4 formal verification, and Linux/Omarchy hardware & desktop internals.
-
+Physicist & systems builder in Berlin — pure-Rust scientific computing, Lean 4 formal verification, and Linux internals.  
 [hemang.science](https://hemang.science) · [LinkedIn](https://www.linkedin.com/in/hemang-kumawat-97299a232)
 
-#### Selected Work
+```mermaid
+xychart-beta
+    title "Monthly Commit Cadence (Mar–Dec 2026 · 3,994 commits · 242 active days)"
+    x-axis [Mar, Apr, May, Jun, Jul, Aug, Sep, Oct, Nov, Dec]
+    y-axis "Commits" 0 --> 1200
+    bar [1, 254, 283, 87, 281, 465, 499, 1070, 809, 245]
+    line [1, 254, 283, 87, 281, 465, 499, 1070, 809, 245]
+```
 
-- **[bioem-rs](https://github.com/HemangKumawat/bioem-rs)** — Pure-Rust GPU Local Subtraction FEM, Vulkan ray-query cortical geometry, exact invariant-subspace Kalman smoothing, and 107 Lean 4 proofs for EEG/MEG ([showcase](https://hemang.science/bioem-rs/)).
-- **[marimo-rs](https://github.com/HemangKumawat/marimo-rs)** — Pure-Rust reactive notebook, incremental Python/SQL kernel, and WASM 2D embedding explorer inspired by `marimo` (`#![forbid(unsafe_code)]`, 17 Lean 4 theorems).
-- **[statera](https://github.com/HemangKumawat/statera)** — Single-binary, post-quantum (`X25519MLKEM768` + `ML-DSA-65`) Rust ERP & CRM with formally verified conservation invariants.
-- **[sky-open-science](https://github.com/HemangKumawat/sky-open-science)** — Confound-audited open-science multi-omics, HRV, dual-lab EEG topology, and structural pharmacology with reproducible guards ([site](https://hemang.science/sky-open-science/)).
-- **[germany-homelessness-atlas](https://github.com/HemangKumawat/germany-homelessness-atlas)** — Public-record atlas of homelessness in Germany (*Wohnungslosigkeit-Atlas*), every figure linked to an archived primary source.
-- **[egis-fingerprint](https://github.com/HemangKumawat/egis-fingerprint)** — Rust `fprintd`-compatible daemon, PAM adapter, and CLI for the Egis `1c7a:0582` USB sensor using Microsoft SDCP over `nusb`.
+```mermaid
+xychart-beta
+    title "24h Circadian Coding Rhythm (Europe/Berlin · Peak 23:00–02:00)"
+    x-axis ["00", "01", "02", "03", "04", "05", "06", "07", "08", "09", "10", "11", "12", "13", "14", "15", "16", "17", "18", "19", "20", "21", "22", "23"]
+    y-axis "Commits" 0 --> 320
+    bar [233, 277, 143, 115, 134, 130, 234, 94, 150, 98, 113, 150, 160, 150, 183, 191, 180, 184, 186, 166, 134, 153, 200, 236]
+```
 
-#### Upstream & Linux Hardware
-
-- Mainline Linux 6.17 (`sm8150`) Pixel 4 XL bring-up in [omarchy-mobile-coral](https://github.com/HemangKumawat/omarchy-mobile-coral) and merged into [`derekross/omamobile`](https://github.com/derekross/omamobile/pull/52).
-- Contributions across [`omacom/omarchy`](https://github.com/omacom/omarchy), [`omarchy-notification-center`](https://github.com/jankeesvw/omarchy-notification-center), [`omarchy-tray`](https://github.com/TyRichards/omarchy-tray), and [`zeffiro_interface`](https://github.com/sampsapursiainen/zeffiro_interface).
-
----
-
-#### Engineering Telemetry
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/3d-contrib-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/3d-contrib-light.svg">
-  <img alt="3D Isometric GitHub Contribution Terrain (Public + Private Cadence)" src="./assets/3d-contrib-dark.svg" width="100%">
-</picture>
-
-<img alt="Circadian Coding Rhythm (Europe/Berlin) & Kernel-Verified Lean 4 Proofs" src="./assets/engineering-telemetry.svg" width="100%">
-
-<sub>Refreshed locally and privacy-audited for zero private repository names or credentials before publishing.</sub>
+| Local Shipping (Mar–Dec 2026) | Peak Rhythm (Berlin) | Lean 4 Kernel Proofs |
+|---|---|---|
+| **3,994** commits · **242** active days | **23:00–02:00** (37% night · 29% wknd) | **59/59** specs · **2,306** theorems · `0 sorry` |
